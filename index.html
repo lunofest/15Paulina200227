@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <meta property="og:title" content="Paulina - Mis XV Años" />
+    <meta property="og:description"
+        content="¡La cuenta regresiva ha comenzado! Descubre los detalles y confirma tu asistencia." />
+
+    <meta property="og:image"
+        content="https://lunofest.github.io/15Paulina200227/assets/imagenes/miniatura.png" />
+    <meta property="og:url" content="https://lunofest.github.io/15Paulina200227/" />
+    <meta property="og:type" content="website" />
+
+    <meta property="og:image:type" content="image/png" />
+
+
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="estilos/normalize.css?v65">
+  <link rel="stylesheet" href="estilos/styles.css?v65">
+  <link rel="stylesheet" href="estilos/mediaQueries.css?v65">
+
+
+  <script src="cache.js"></script>
+  <script src="main.js"></script>
+
+  <title>Mis 15 años</title>
+</head>
+
+<body>
+
+
+  <header class="header">
+
+    <div class="header__principal">
+      <h1 class="header__name">Paulina</h1>
+      <h3 class="header__subtitle">¡MIS XV AÑOS!</h3>
+      <div class="header__temporizador">
+        <div class="contador">
+          <div class="contador__tiempo">
+            <div>
+              <span class="span__numero" id="dias">00</span>
+              <span class="span__text">días</span>
+            </div>
+            <div>
+              <span class="span__numero" id="horas">00</span>
+              <span class="span__text">horas</span>
+            </div>
+            <div>
+              <span class="span__numero" id="minutos">00</span>
+              <span class="span__text">min</span>
+            </div>
+            <div>
+              <span class="span__numero" id="segundos">00</span>
+              <span class="span__text">seg</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="musica">
+      <audio src="assets/musica.mp3"></audio>
+      <button class="musica__button musica__button--play">
+        <span class="musica__icon musica__icon--play">▶</span>
+        <span class="musica__icon musica__icon--pause">||</span>
+      </button>
+    </div>
+
+    <div class="arrow-container">
+      <div class="arrow"></div>
+    </div>
+    <img class="header__wave" src="assets/vectores/wave.svg" alt="">
+  </header>
+
+  <main>
+
+    <video src="assets/body.mp4" class="video" autoplay loop muted></video>
+
+    <section class="bloque frase">
+
+      <h3 class="frase_paragraph">"Llegué a este mundo con ilusión y hoy, a mis 15 años, mis sueños comienzan a tomar vuelo. <br> El cielo
+                brillará con nuevas esperanzas y guardaré en mi corazón los recuerdos de mi dulce niñez. <br> Será un
+                momento único e inolvidable, y me encantaría compartirlo con las personas que más quiero. <br> Vos sos
+                una de ellas, y espero que estés conmigo esa noche tan especial." <br> <b>Paulina</b> </h3>
+
+    </section>
+
+    <section class="donde">
+
+      
+      <!-- <article class="donde__content">
+
+        <img class="donde__icon" src="assets/vectores/ubicacionICON.svg" alt="">
+
+        <img class="donde__img" src="assets/imagenes/iglesia.webp" alt="">
+
+        <div class="donde__texts">
+          <h4 class="donde__text donde__name">Iglesia Catedral Nuestra Señora de la Encarnación</h4>
+          
+          <h4 class="donde__text donde__direccion">Av. 24 de Septiembre 420, San Miguel de Tucumán</h4>
+          <h4 class="donde__text donde__direccion">20 de Diciembre del 2025</h4>
+          <h4 class="donde__text donde__hora">20:30hs</h4>
+        </div>
+
+        <a class="boton__cta" href="https://maps.app.goo.gl/52E5AttAjaVRdzcbA">VER UBICACION</a>
+
+      </article>  -->
+
+      <article class="donde__content">
+
+        <img class="donde__icon" src="assets/vectores/ubicacionICON.svg" alt="">
+
+        <img class="donde__img" src="assets/imagenes/salon.webp" alt="">
+
+        <div class="donde__texts">
+          <h4 class="donde__text donde__name">Salón Conticello</h4>
+          <h4 class="donde__text donde__direccion">Ruta 9 kilometro 1301, Tafí Viejo, Tucumán</h4>
+          <h4 class="donde__text donde__direccion">20 de Febrero del 2027</h4>
+          <h4 class="donde__text donde__hora"> de 22:00 a 05:00hs</h4>
+        </div>
+
+        <a class="boton__cta" href="https://maps.app.goo.gl/CV5efn4wptqV1bBv7">VER UBICACION</a>
+
+      </article>
+
+
+
+    </section>
+
+    <section class="agradecimiento block glow contenedor" data-aos="fade-up">
+
+      <div class="agradecimiento__contenedor">
+        <p class="parrafo parrafo--agradecimiento">
+       "Deseo desde mi corazón agradecerles eternamente a mis padres y todos aquellos familiares que me ayudaron a
+          que mis 15 tan anhelados sean realidad y quiero destacar su valioso sacrificio, ya que su apoyo
+          fue fundamental para realizar este día tan importante y significativo en mi vida"
+        </p>
+
+        <!-- ---- padres ----- -->
+        <div class="agradecimiento__container">
+          <h4 class="agradecimiento__title">Mis Padres</h4>
+          <div class="agradecimiento__fotos" data-aos="fade-right">
+
+            <div class="agradecimiento__picture">
+
+              
+             <img class="agradecimiento__img" src="assets/imagenes/mama.webp" alt=""> 
+              <h5 class="agradecimiento__name">Flavia Paredes</h5>
+
+            </div>
+
+             <div class="agradecimiento__picture">
+              
+          <img class="agradecimiento__img" src="assets/imagenes/papa.webp" alt=""> 
+              <h5 class="agradecimiento__name">Daniel Acosta</h5>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- ---- padrinos ----- -->
+
+         <div class="agradecimiento__container">
+          <h4 class="agradecimiento__title agradecimiento__title--active">Mis Padrinos</h4>
+          <div class="agradecimiento__fotos" data-aos="fade-left">
+
+            <div class="agradecimiento__picture">
+
+          <img class="agradecimiento__img" src="assets/imagenes/madrina.webp" alt=""> 
+              <h5 class="agradecimiento__name">Rosita Acosta</h5>
+            </div>
+
+            <div class="agradecimiento__picture">
+              
+
+              <img class="agradecimiento__img" src="assets/imagenes/padrino.webp" alt=""> 
+              <h5 class="agradecimiento__name">Gabriel Paredes</h5>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+
+    </section>
+
+
+        <section class="regalos">
+
+      <img class="regalos__icon" src="assets/vectores/regalosICON.svg" alt="">
+      <h4 class="regalos__title">Mesa de regalos</h4>
+      <h4 class="regalos__parrafo">Tu presencia es mi mejor regalo, pero si querés hacerme un presente, podrás dejarlo en mi mesa de regalos, o depositar tu sobre en la urna, también podés hacerlo
+                por transferencia a mi cuenta...</h4>
+
+
+      <button class="regalos__button">VER DATOS BANCARIOS</button>
+      <div class="datos" id="datos">
+        <div class="line"></div>
+        <h5 class="datos__title">Titular</h5>
+        <h5 class="datos__cbu">PAULINA ACOSTA PAREDES <br> Naranja X</h5> <br>
+        <!-- <button class="datos__copiar" data-copy-target=".datos__cbu">
+          <img class="copiar__icon" src="assets/vectores/copiar.svg" alt="Copiar">
+          COPIAR CBU</button>  -->
+
+         <h5 class="datos__title">Alias:</h5>
+        <h5 class="datos__alias">PAULINAACOSTA15</h5>
+        <button class="datos__copiar" data-copy-target=".datos__alias">
+          <img class="copiar__icon" src="assets/vectores/copiar.svg" alt="Copiar">
+          COPIAR ALIAS</button> 
+
+        <div class="line"></div>
+      </div>
+
+      <div class="mensaje-copiado" id="mensajeCopiado">
+        <i class="fas fa-check-circle"></i> Copiado exitosamente
+      </div>
+
+
+
+
+      <img class="regalos__wave1" src="assets/vectores/wave.svg" alt="">
+      <img class="regalos__wave2" src="assets/vectores/wave.svg" alt="">
+    </section>
+
+    <section class="playlist">
+      <img class="playlist__icon" src="assets/vectores/playlistICON.svg" alt="">
+      <h4 class="playlist__title">¿Qué canciones no pueden faltar?</h4>
+      <h5 class="playlist__paragraph">¡Ayúdame sugiriendo las canciones que pensás que no pueden faltar en mi cumple!
+      </h5>
+
+      <div class="playlist__inputs">
+        <input class="playlist__input" type="text" id="nombre" placeholder="Tu nombre*" required>
+        <input class="playlist__input" type="text" id="cancion" placeholder="Nombre de la canción*" required>
+        <input class="playlist__input" type="text" id="link" placeholder="(opcional) link de YouTube, Spotify, etc">
+        <button class="boton__cta" id="playlistbtn">ENVIAR RECOMENDACION</button>
+        <p id="error-mensaje" class="error-message"></p>
+      </div>
+    </section>
+
+    <section class="dresscode">
+      <img class="dresscode__img" src="assets/vectores/dresscodeICON.svg" alt="">
+      <h4 class="dresscode__title">Código de vestimenta</h4>
+      <h4 class="dresscode__subtitle">Se reserva el color Azul para la Quinceañera</h4>
+      <h4 class="dresscode__aviso">ELEGANTE </h4>
+      <button class="dresscode__ejemplo">VER EJEMPLO</button>
+      <div class="lightbox" id="lightbox">
+        <img class="lightbox__imagen" src="assets/imagenes/drescode.webp" alt="Imagen de ejemplo">
+        <button class="lightbox__cerrar">Cerrar</button>
+      </div>
+
+    </section>
+
+
+  <section class="album contenedor block glow" data-aos="flip-left">
+
+            <div class="album__container" id="albumDigital">
+                <h3 class="title title--album">Mi álbum compartido</h3>
+                <img class="album__img" src="assets/imagenes/album.webp" id="album" alt="">
+                <h3 class="parrafo parrafo--album">
+                    Quiero inmortalizar este maravilloso momento, guardando fotos y para ello tengo mi álbum
+                    digital, ayúdame subiendo tus mejores poses! </h3>
+
+                <div class="arrow-container-album">
+                    <div class="arrow-down-album"></div>
+                </div>
+
+
+                <a class="boton__cta boton__cta4" href="https://mis15paulina.is-great.net/" data-aos="fade-left">Compartir
+                    fotos</a>
+                <!-- Ó podés compartir tus fotos y videos de la fiesta en instagram y etiquétame -->
+
+
+                <!-- <a class=" boton__cta album__insta" href="#albumDigital" data-aos="fade-left">
+                    <img class="album__icon" src="assets/vectores/insta.svg" alt="">@Tu_Instagram</a> -->
+
+                <!-- ----- hastag ------- -->
+
+                <!-- <h4 class="parrafo parrafo__hashtag">#AquiHashtag</h4> -->
+
+            </div>
+
+
+        </section>
+
+
+
+
+    <section class="confirmacion contenedor block glow" id="correo" data-aos="fade-up">
+      <div class="confirmacion__container">
+        <h4 class="parrafo parrafo--confirmacion" data-aos="fade-right">
+          Recordá que tenes hasta el día 20 de Febrero del 2027 para confirmar tu
+          presencia <br>
+        </h4>
+        <div id="asistencia">
+          <div class="asistencia__radios">
+            <label class="asistencia__radio">
+              <input class="assistencia_" type="radio" name="attendanceOption" value="SI ASISTIRÉ"> SI
+              ASISTIRÉ
+            </label>
+            <label class="asistencia__radio">
+              <input class="assistencia_" type="radio" name="attendanceOption" value="NO ASISTIRÉ"> NO
+              ASISTIRÉ
+            </label>
+          </div>
+          <br>
+          <div class="asistencia__datos">
+            <label class="asistencia__label" for="userFullName">Nombre y Apellido:</label>
+            <input class="input__text" type="text" id="userFullName" placeholder="Tu nombre y apellido" required>
+            <br>
+            <label class="asistencia__label asistencia__label2" for="customMessage">Mensaje:</label>
+            <textarea class="input__text input__text2" id="customMessage" placeholder="Mensaje opcional"></textarea>
+            <br>
+            <button class="boton__cta3" id="botoncito1">
+              <img class="whatsapp__icon" src="assets/vectores/whatsapp_redondo.svg" alt="">Confirmar
+              asistencia</button>
+            <button class="boton__cta3" id="botoncito2"><img class="whatsapp__icon"
+                src="assets/vectores/whatsapp_redondo.svg" alt="">Enviar mensaje</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="fraseFinal">
+      <div class="comillas">
+        <img class="fraseFinal__img fraseFinal__img2" src="assets/vectores/apostrofe.svg" alt="">
+      </div>
+      
+      <h5 class="fraseFinal__text">Los momentos felices de la vida se vuelven más maravillosos aun cuando tenemos la suerte de compartirlos con familiares y amigos más queridos... <br> Te espero!</h5>
+        <div class="comillas2">
+          <img class="fraseFinal__img" src="assets/vectores/apostrofe.svg" alt="">
+        </div>
+     
+    </section>
+
+
+
+  </main>
+
+
+  <footer class="footer">
+
+    <h6 class="info__text">
+      Página creada por "Luno Digitales" para los 15 de Paulina - 2026 &copy todos los derechos reservados
+      - <br>
+      <a class="info__link" href="https://www.luno.net.ar/">
+        www.luno.net.ar
+      </a>
+    </h6>
+
+  </footer>
+
+
+
+
+
+
+  <script src="scripts/scripts.js?v65"></script>
+</body>
+
+</html>
